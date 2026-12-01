@@ -1,0 +1,25 @@
+# Raw data (large; available at https://doi.org/10.48610/8c236f2)
+*.zip
+*.gdf
+*.mat
+*.mp3
+Instruction_Sound_Recordings/
+EEG_Trial_Data_Ps_*/
+P_Spectra/
+P_Eye_Muscles/
+Qs/
+data/
+
+# generated reports
+reports/
+
+# Paper
+paper.pdf
+*.pdf
+
+# OS / editor / Python
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
